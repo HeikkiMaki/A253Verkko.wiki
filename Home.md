@@ -7,7 +7,8 @@ Nykyisin lähes kaikki tietoverkot toimivat **TCP/IP**-protokollan varassa. Se o
 Nykyisin käytetään rinnan kahta erillaista IP-osoitejärjestelmää **IPv6** ja **IPv4**. IPv6 on uudempi standardi, jossa osoitteen pituus 128 bitti', josta 48 bittiä on koneen verkkokortin osoitetta. Pääosa järjestelmistä kuitenkin käyttää edelleen vanhaa 32 bittistä IPv4 standardia. Siinä IP-osoite on ns. looginen osoite, jonka käyttäjä tai koneen asnetaja määrittelee koneelle. Sen lisäksi määritellään ns. **verkkopeite** eli **maski**, joka kertoo, mitkä bititi osoitteesta kuuluvat verkon osoitteeseen ja miktä ovat koneen osoitetta verkon sisällä. Lisäksi tarvitaan vielä erillainen fyysinen osoite, jota kutsutaan **MAC-osoitteeksi** (Media Acces Control).   
 
 
-```Connection-specific DNS Suffix  . : starasoft.intra
+```shell 
+Connection-specific DNS Suffix  . : starasoft.intra
    Description . . . . . . . . . . . : Hyper-V Virtual Ethernet Adapter #2
    Physical Address. . . . . . . . . : 84-A9-3E-8C-21-1A
    DHCP Enabled. . . . . . . . . . . : Yes
@@ -23,4 +24,5 @@ Nykyisin käytetään rinnan kahta erillaista IP-osoitejärjestelmää **IPv6** 
    DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2D-E1-42-DF-84-A9-3E-8C-21-1A
    DNS Servers . . . . . . . . . . . : 10.66.0.2
                                        10.66.0.3
-   NetBIOS over Tcpip. . . . . . . . : Enabled ```
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+```

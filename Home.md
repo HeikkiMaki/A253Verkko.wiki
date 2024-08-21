@@ -62,9 +62,10 @@ Jaetaan verkko kahtia lisäämällä maskiin 1 bitti `10.0.0.0//9` ja uusi desim
 
 | Painoarvo | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
 |---|---|---|---|---|---|---|---|---|
-2:n potenssi | 2^7^ | 2^6^ | 2^5^ | 2^4^ |2^3^ |2^2^ |2^1^ |2^0^ 
+2:n potenssi | 2<sup>7 | 2<sup>6 | 2<sup>5 | 2<sup>4 |2<sup>3 |2<sup>2 |2<sup>1 |2<sup>0 
 Desimaaliluku | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1
- 
+Bittikuvio | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 1 |
+Tulo | 128 | 0 | 0 | 16 | 0 | 0 | 0 | 1 |
 
 
 

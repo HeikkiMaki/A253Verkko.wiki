@@ -32,5 +32,11 @@ Näiden tietojen perusteella saadaan piirrettyä kaaviokuva luokan verkosta:
 
 ![Luokan Verkko](https://github.com/user-attachments/assets/ca828bd8-d1da-4ccc-b9be-396805c57ae3)
 
+## IPv4-osoitteet
+IPv4 osoitteessa on 32 bittiä. Osoite koostuu koneosasta (host) ja verkko-osasta (network). Teoriassa verkko-osassa voi olla 1-31 bittiä, mutta käytänössä raja yleensä vedetään 8 bitin välein, jolloin puhutaan **luokallisista** (class based) osoitteista. Reitittimissä ja operaattoreiden asiakasverkoissa käytetään yleensä luokattomia (Classless Inter Domain Routing) osotteita, joissa maski määritellään tarpeen mukaan. 
+ 
 
-
+## Luokalliset IP-osoitteet 
+| Luokka | Bittimaski | Desimaalimaski | Osoitealue |
+|---|---|---|---|
+A | /8 | 255.0.0.0 | 0.0.0.0 - 127.255.255.255

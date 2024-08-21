@@ -28,6 +28,9 @@ Connection-specific DNS Suffix  . : starasoft.intra
                                        10.66.0.3
    NetBIOS over Tcpip. . . . . . . . : Enabled
 ```
+Näiden tietojen perusteella saadaan piirrettyä kaaviokuva luokan verkosta:
+
+![Luokan Verkko](https://github.com/user-attachments/assets/ca828bd8-d1da-4ccc-b9be-396805c57ae3)
 
 
 

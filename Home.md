@@ -28,6 +28,7 @@ Connection-specific DNS Suffix  . : starasoft.intra
                                        10.66.0.3
    NetBIOS over Tcpip. . . . . . . . : Enabled
 ```
+
 Näiden tietojen perusteella saadaan piirrettyä kaaviokuva luokan verkosta:
 
 ![Luokan Verkko](https://github.com/user-attachments/assets/ca828bd8-d1da-4ccc-b9be-396805c57ae3)
@@ -37,6 +38,10 @@ IPv4 osoitteessa on 32 bittiä. Osoite koostuu koneosasta (host) ja verkko-osast
  
 
 ## Luokalliset IP-osoitteet 
-| Luokka | Bittimaski | Desimaalimaski | Osoitealue |
-|---|---|---|---|
-A | /8 | 255.0.0.0 | 0.0.0.0 - 127.255.255.255
+| Luokka | Bittimaski | Desimaalimaski | Osoitealue | Osoitteita / verkko |
+|---|---|---|---|---|
+A | /8 | 255.0.0.0 | 0.0.0.0 - 127.255.255.255 |16milj.
+B | /16 | 255.255.0.0 | 128.0.0.0 - 191.255.255.255 | 65 536
+C | /24 | 255.255.255.0 | 192.0.0.0 - 223.255.255.255 | 256
+
+Näiden lisäksi on myös D- ja E- luokka. Ne eivät kuitenkaan ota kantaa verkkobittien määrään. D-luokka on ryhmäosoitteita varten (multicast group). Osoitteen alkuosa (ensimmäinen oktetti) on välillä 224 - 239. E-luokka, joka (Experimental) on tarkoitettu tilapäiseen käyttöön, kun kehitetään uusia protokollia.  

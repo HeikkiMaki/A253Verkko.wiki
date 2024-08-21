@@ -1,3 +1,26 @@
 # TCP/IP-verko
 
-Nykyisin lähes kaikki tietoverkot toimivat **TCP/IP**-protokollan varassa. Se on lyhenne sanoista **Transmission Control Protocol / Internet Protocol**. Liikenne internetissä liikkuu IP-osoitteen perusteella. Käyttäjät eivät kuitenkaan kirjoita osoitteita suoraan, vaan käyttävät koneidein nimiä. Yleensä nimi selviää hakukonetta kuten Googlea tai Bingiä käyttämällä. **DNS-palvelu (Domain Name Service)** vaihtaa nimen sitä vastaavaksi IP-osoitteeksi.  
+Nykyisin lähes kaikki tietoverkot toimivat **TCP/IP**-protokollan varassa. Se on lyhenne sanoista **Transmission Control Protocol / Internet Protocol**. Liikenne internetissä liikkuu IP-osoitteen perusteella. Käyttäjät eivät kuitenkaan kirjoita osoitteita suoraan, vaan käyttävät koneidein nimiä. Yleensä nimi selviää hakukonetta kuten Googlea tai Bingiä käyttämällä. **DNS-palvelu (Domain Name Service)** vaihtaa nimen sitä vastaavaksi IP-osoitteeksi.
+
+
+## IP-osoitteet 
+Nykyisin käytetään rinnan kahta erillaista IP-osoitejärjestelmää **IPv6** ja **IPv4**. IPv6 on uudempi standardi, jossa osoitteen pituus 128 bitti', josta 48 bittiä on koneen verkkokortin osoitetta. Pääosa järjestelmistä kuitenkin käyttää edelleen vanhaa 32 bittistä IPv4 standardia. Siinä IP-osoite on ns. looginen osoite, jonka käyttäjä tai koneen asnetaja määrittelee koneelle. Sen lisäksi määritellään ns. **verkkopeite** eli **maski**, joka kertoo, mitkä bititi osoitteesta kuuluvat verkon osoitteeseen ja miktä ovat koneen osoitetta verkon sisällä. Lisäksi tarvitaan vielä erillainen fyysinen osoite, jota kutsutaan **MAC-osoitteeksi** (Media Acces Control).   
+
+
+```Connection-specific DNS Suffix  . : starasoft.intra
+   Description . . . . . . . . . . . : Hyper-V Virtual Ethernet Adapter #2
+   Physical Address. . . . . . . . . : 84-A9-3E-8C-21-1A
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::cfaa:7e74:e1b8:bb80%11(Preferred)
+   IPv4 Address. . . . . . . . . . . : 192.168.253.117(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Sunday, 18 August 2024 23.31.26
+   Lease Expires . . . . . . . . . . : Monday, 26 August 2024 23.31.25
+   Default Gateway . . . . . . . . . : 192.168.253.1
+   DHCP Server . . . . . . . . . . . : 10.66.0.2
+   DHCPv6 IAID . . . . . . . . . . . : 411347262
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2D-E1-42-DF-84-A9-3E-8C-21-1A
+   DNS Servers . . . . . . . . . . . : 10.66.0.2
+                                       10.66.0.3
+   NetBIOS over Tcpip. . . . . . . . : Enabled ```

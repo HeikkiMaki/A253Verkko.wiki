@@ -26,3 +26,5 @@ Connection-specific DNS Suffix  . : starasoft.intra
                                        10.66.0.3
    NetBIOS over Tcpip. . . . . . . . : Enabled
 ```
+
+![Luokan Verkko](https://github.com/user-attachments/assets/1edf56dc-3ff9-4e79-a2b9-a2933d084612)

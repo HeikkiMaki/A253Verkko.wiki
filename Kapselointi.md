@@ -14,3 +14,5 @@ Internet-kerros huolehtii reitityksestä IP-osoitteiden verkko-osan perusteella.
 Kuljetuskerroksen porttinumero ja IP-osoite muodostavat yhdessä ns **soketin (socket)**, joka yksilöi asiakkaan ja palvelimen välisen yhteyden.
 
 Liityntäkerroksen Ethernet-protokolla tarjoaa fyysiset MAC-osoitteet lähiverkkokäyttöön ja sen avulla varmistetaan, että vastaanotetut datapaketit ovat ehjiä.
+
+![kapsulointi piilossa](https://github.com/user-attachments/assets/9df89f37-ef11-4eb0-91bd-b9b07e26220c)

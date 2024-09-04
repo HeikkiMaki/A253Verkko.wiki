@@ -150,7 +150,16 @@ Interface: 172.17.96.1 --- 0x13
   239.255.255.250       01-00-5e-7f-ff-fa     static
   255.255.255.255       ff-ff-ff-ff-ff-ff     static
 ```
+`ff-ff-ff-ff-ff-ff` MAC-osoitteessa kaikki 48 bittiä ovat 1-bittejä. Tämä merkintä tarkoittaa kaikkia koneita. Sitä käytetään lähetettäessä levitysviestejä (broadcast). MAC-osoitteissa käytetään heksadesimaalunumeroita. 8 1-bittiä on heksadesimaalimuodossa `ff`.'¨
 
+| Binääriluku | Desimaaliluku | Heksadesimaaliluku |
+|---|---|---|
+`00000000` | 0 | 0
+`00000001` | 1 | 1
+`00000010` | 2 | 2
+`00000011` | 3 | 3
+`00001010`
+ 
 
 
 

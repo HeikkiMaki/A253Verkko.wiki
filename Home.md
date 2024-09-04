@@ -96,11 +96,61 @@ Internetissä tapahtuvassa liikenteessä IP-osoite on ostettava ja rekisteröit�
 Kun tietokone haluaa lähettää dataa toiselle tietokoneelle, se selvittää ensin ovatko IP-osoitteet samassa verkossa vai eri verkoissa.
 
 #Lähettäjä ja vastaanottaja eri verkoissa
-`Verrataan omaa IP-osoitetta 192.168.253.100 ja maskia /24 toisen koneen IP-osoitteeseen 140.82.121.3 ja omaan maskiin /24
-Jos tulos ei ole sama, vastaanottaja on toisessa verkossa ja paketti pitää lähettää lähimmälle reitittimelle eli ns. oletysyhdyskäytävälle.
-Katsotaan omista asetuksista, mikä on tämän reitittimen IP-osoite 192.168.253.1
+1.Verrataan omaa IP-osoitetta `192.168.253.100` ja maskia `/24` toisen koneen IP-osoitteeseen `140.82.121.3` ja omaan maskiin `/24`
+2.Jos tulos ei ole sama, vastaanottaja on toisessa verkossa ja paketti pitää lähettää lähimmälle reitittimelle eli ns. oletysyhdyskäytävälle.
+Katsotaan omista asetuksista, mikä on tämän reitittimen IP-osoite `192.168.253.1`
 Kysytään ARP-kyselyllä reitittimen fyysinen osoite
-Lähetetään paketti reitittimen ilmoittamaan fyysiseen osoitteeseen c8-cb-b8-de-6b-00.`
+Lähetetään paketti reitittimen ilmoittamaan fyysiseen osoitteeseen `c8-cb-b8-de-6b-00.`
+
+# Lähettäjä ja vastaanottaja eri verkoissa
+1. Verrataan omaa IP-osoitetta `192.168.253.100`ja maskia `/24` toisen koneen IP-osoitteeseen `140.82.121.3` ja omaan maskiin `/24`
+2. Jos tulos ei ole sama, vastaanottaja on toisessa verkossa ja paketti pitää lähettää lähimmälle reitittimelle eli ns. oletysyhdyskäytävälle.
+3. Katsotaan omista asetuksista, mikä on tämän reitittimen IP-osoite `192.168.253.1`
+4. Kysytään ARP-kyselyllä reitittimen fyysinen osoite
+5. Lähetetään paketti reitittimen ilmoittamaan fyysiseen osoitteeseen `c8-cb-b8-de-6b-00`.
+
+
+ARP-kyselyiden vastaukset tallennetaan tietokoneen ARP-välimuistiin (ARP Cache) Windows-koneissa tietoa pidetään välimuistuissa 4 minuuttia. Aktiivilaitteiden ARP-välimuisteissa yleensä puoli tuntia. Arp-välimuistin sisällön saa näkyviin komenolla `arp -a`
+
+```shell
+ Interface: 192.168.253.117 --- 0xc
+  Internet Address      Physical Address      Type
+  192.168.253.1         c8-cb-b8-de-6b-00     dynamic
+  192.168.253.100       9c-7b-ef-43-c9-13     dynamic
+  192.168.253.101       84-a9-3e-8c-21-1b     dynamic
+  192.168.253.102       84-a9-3e-8c-24-89     dynamic
+  192.168.253.103       84-a9-3e-8c-24-c1     dynamic
+  192.168.253.104       84-a9-3e-8c-24-92     dynamic
+  192.168.253.105       84-a9-3e-8c-24-9b     dynamic
+  192.168.253.106       84-a9-3e-8c-21-16     dynamic
+  192.168.253.107       84-a9-3e-8c-24-40     dynamic
+  192.168.253.108       84-a9-3e-8c-24-26     dynamic
+  192.168.253.109       84-a9-3e-8c-1f-61     dynamic
+  192.168.253.110       84-a9-3e-8c-24-70     dynamic
+  192.168.253.111       84-a9-3e-8c-24-95     dynamic
+  192.168.253.113       84-a9-3e-8c-1f-9e     dynamic
+  192.168.253.114       84-a9-3e-8c-24-8c     dynamic
+  192.168.253.115       84-a9-3e-8c-24-94     dynamic
+  192.168.253.118       84-a9-3e-8c-24-63     dynamic
+  192.168.253.119       84-a9-3e-8c-24-42     dynamic
+  192.168.253.120       84-a9-3e-8c-1e-2a     dynamic
+  192.168.253.255       ff-ff-ff-ff-ff-ff     static
+  224.0.0.22            01-00-5e-00-00-16     static
+  224.0.0.251           01-00-5e-00-00-fb     static
+  224.0.0.252           01-00-5e-00-00-fc     static
+  239.255.255.250       01-00-5e-7f-ff-fa     static
+  255.255.255.255       ff-ff-ff-ff-ff-ff     static
+
+Interface: 172.17.96.1 --- 0x13
+  Internet Address      Physical Address      Type
+  172.17.111.255        ff-ff-ff-ff-ff-ff     static
+  224.0.0.22            01-00-5e-00-00-16     static
+  224.0.0.251           01-00-5e-00-00-fb     static
+  224.0.0.252           01-00-5e-00-00-fc     static
+  239.255.255.250       01-00-5e-7f-ff-fa     static
+  255.255.255.255       ff-ff-ff-ff-ff-ff     static
+```
+
 
 
 

@@ -87,3 +87,20 @@ Sallitut okteti ovat
 * 252
 
 Lisäksi muissa kuin viimeissä oktetissa voi käyttää 254 ja 255 arvoja.
+
+# Julkiset ja yksityiset osoitteet
+Internetissä tapahtuvassa liikenteessä IP-osoite on ostettava ja rekisteröitävä organisaatiolle. Julkisesti näkyvillä palvelimilla ja organisaation Internettiin yhdistävällä reitittimellä pitää olla tällainen julkinen (public) osoite. Organisaatioiden sisäisissä verkoissa sen sijaa käytetään **yksityisiä (private)** osoitteita, joita kukaan ei omista. Nämä osoittee muutetaan Internettiin suuntautuvassa liikenteessä julkisiksi osoitteiksi **osoitteenkääntöpalvelun (NAT, Network Address Translation)** avulla. Yksityisiä osoitteita kutsutaan myös Intranet-osoitteiksi. Käytettävissä olevat yksityisosoitteet ilmenevät seuraavasta taulukosta:
+
+
+#Looginen ja fyysinen osoite
+Kun tietokone haluaa lähettää dataa toiselle tietokoneelle, se selvittää ensin ovatko IP-osoitteet samassa verkossa vai eri verkoissa.
+
+#Lähettäjä ja vastaanottaja eri verkoissa
+`Verrataan omaa IP-osoitetta 192.168.253.100 ja maskia /24 toisen koneen IP-osoitteeseen 140.82.121.3 ja omaan maskiin /24
+Jos tulos ei ole sama, vastaanottaja on toisessa verkossa ja paketti pitää lähettää lähimmälle reitittimelle eli ns. oletysyhdyskäytävälle.
+Katsotaan omista asetuksista, mikä on tämän reitittimen IP-osoite 192.168.253.1
+Kysytään ARP-kyselyllä reitittimen fyysinen osoite
+Lähetetään paketti reitittimen ilmoittamaan fyysiseen osoitteeseen c8-cb-b8-de-6b-00.`
+
+
+

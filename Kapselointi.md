@@ -5,10 +5,12 @@ Tietoliikenteessä käytetään samanaikasesti useita eri tiedonsiirtoon liittyv
 
 Edellisessä kuvassa näkyy TCP/IP-protokollapinon rakenne. Ylin kerros on ns. sovelluskerros, jossa toimivat palvelinohjelmistojen protokollat, kuten web:n **http** (HyperText Transfer Protocol) ja **https** (Secure HyperText Transfer Protocol).Tukihenkilö ei joudu ottamaan kantaa näiden protokollien toimintaa muuten kuin palomuurisääntöjen yhteydessä.
 
-Kuljetuskerroksella toimi kaksi protokollaa: **TCP( Transmission Control Protocol)** ja UDP (User Datagram Protocol)**. Niiden tehtävä on pilkkoa asiakkaan ja palvelimen välinen datavirta järkevän kokoisiin tiedonsiirtoyksiköihin (protocol data unit) eli ns. paketteihin ( packet).
+Kuljetuskerroksella toimi kaksi protokollaa: **TCP( Transmission Control Protocol)** ja UDP (User Datagram Protocol)**. Niiden tehtävä on pilkkoa asiakkaan ja palvelimen välinen datavirta järkevän kokoisiin tiedonsiirtoyksiköihin (protocol data unit) eli ns. paketteihin ( packet). Kuljetuskerroksen tiedoista tärkein on porttinumero (port number), joka kertoo paketia lähettävän ja vastaanottava ohjelman.
 
 TCP on tarkoitettu suurempien ja luotettavuutta vaativien datasiirto-operaatioiden suorittamiseen. UDP taas on suunniteltu lyhyiden viestien lähettämiseen.
 
-Internet-kerros huolehtii reitityksestä IP-osoitteiden verkko-osan perusteella. **ICMP (Internet Control Message Protocol)** mahdollistaa verkon aktiivilaitteiden ja tarvittaessa tietokoneiden asetusten muuttamisen tai muutoksista ilmoittamiseen. **PING (Packet Internet Grapher)** Käyttää ICMP-protokollaa **IGMP (Internet Group Management Protocol)** mahdollistaa ryhmäosoitteuden ylläpidon. (D-luokab osoitteet). **GRE (Generic encapsulation) mahdollistaa erilaisten VPN-ratkaisujen (Virtual Private Network) toimintaa.
+Internet-kerros huolehtii reitityksestä IP-osoitteiden verkko-osan perusteella. **ICMP (Internet Control Message Protocol)** mahdollistaa verkon aktiivilaitteiden ja tarvittaessa tietokoneiden asetusten muuttamisen tai muutoksista ilmoittamiseen. **PING (Packet Internet Grapher)** Käyttää ICMP-protokollaa **IGMP (Internet Group Management Protocol)** mahdollistaa ryhmäosoitteuden ylläpidon. (D-luokan osoitteet). **GRE (Generic encapsulation) mahdollistaa erilaisten VPN-ratkaisujen (Virtual Private Network) toimintaa. 
+
+Kuljetuskerroksen porttinumero ja IP-osoite muodostavat yhdessä ns **soketin (socket)**, joka yksilöi asiakkaan ja palvelimen välisen yhteyden.
 
 Liityntäkerroksen Ethernet-protokolla tarjoaa fyysiset MAC-osoitteet lähiverkkokäyttöön ja sen avulla varmistetaan, että vastaanotetut datapaketit ovat ehjiä.

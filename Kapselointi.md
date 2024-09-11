@@ -42,4 +42,8 @@ Porttinumeroita voi tarkastella komenolla `netstat`. Se kertoo, mitä soketteja 
   TCP    192.168.253.117:56643  20.199.120.85:https    ESTABLISHED
   TCP    192.168.253.117:56715  stara-sccm:10123       ESTABLISHED
 ```
-Jos tilana on `ESTABLISHED` koneesta on aktiivinen yhteys toiseen koneeseen. `TIME_WAIT`-tila kertoo että yhtettä ollaan lopettamassa, mutta odotetaan vielä mahdollisesto puutuvia paketteja. `CLOSE_WAIT`-tilassa on yhteyden aloittaja on ilmoittanut katkaisevan yhteiden, mutta odottaa toisen pään ilmoittavan myös yhteyden katkaisemisesta. `LISTENING` kertoo, että koneesa on palvelinsovellus, joka käyttää porttia ja ottaa yhteyksiä ulkopuolelta. 
+Jos tilana on `ESTABLISHED` koneesta on aktiivinen yhteys toiseen koneeseen. `TIME_WAIT`-tila kertoo että yhtettä ollaan lopettamassa, mutta odotetaan vielä mahdollisesto puutuvia paketteja. `CLOSE_WAIT`-tilassa on yhteyden aloittaja on ilmoittanut katkaisevan yhteiden, mutta odottaa toisen pään ilmoittavan myös yhteyden katkaisemisesta. `LISTENING` kertoo, että koneesa on palvelinsovellus, joka käyttää porttia ja ottaa yhteyksiä ulkopuolelta.
+![Soketti drawio](https://github.com/user-attachments/assets/7aeca76c-b9a4-435d-b981-dfefc056c0a7)
+
+Työaseman täytyy tietää palvelimen IP-osoite ja palvelinohjelman käyttämä kuljetusprotokolla (TCP tai UDP) ja porttinumero. Ensimmäisen viestin yhteydessä palvelin saa tietää, mihin porttiin ja IP-osoitteeseen työasemalle vastataan (return socket). Työaseman porttinumerot ovat **dynaamisia**, joka tarkoittaa sitä, että portiksi valitaan jokin yli 1024 oleva portti, joka ei ole muussa käytössä sillä hetkellä. Käytännössä numerot ovat Windows-koneissa yli 10 000. 
+ 

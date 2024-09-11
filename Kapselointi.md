@@ -42,3 +42,4 @@ Porttinumeroita voi tarkastella komenolla `netstat`. Se kertoo, mitä soketteja 
   TCP    192.168.253.117:56643  20.199.120.85:https    ESTABLISHED
   TCP    192.168.253.117:56715  stara-sccm:10123       ESTABLISHED
 ```
+Jos tilana on `ESTABLISHED` koneesta on aktiivinen yhteys toiseen koneeseen. `TIME_WAIT`-tila kertoo että yhtettä ollaan lopettamassa, mutta odotetaan vielä mahdollisesto puutuvia paketteja. `CLOSE_WAIT`-tilassa on yhteyden aloittaja on ilmoittanut katkaisevan yhteiden, mutta odottaa toisen pään ilmoittavan myös yhteyden katkaisemisesta. `LISTENING` kertoo, että koneesa on palvelinsovellus, joka käyttää porttia ja ottaa yhteyksiä ulkopuolelta. 

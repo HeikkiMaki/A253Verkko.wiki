@@ -45,8 +45,14 @@ Porttinumeroita voi tarkastella komenolla `netstat`. Se kertoo, mitä soketteja 
 Jos tilana on `ESTABLISHED` koneesta on aktiivinen yhteys toiseen koneeseen. `TIME_WAIT`-tila kertoo että yhtettä ollaan lopettamassa, mutta odotetaan vielä mahdollisesto puutuvia paketteja. `CLOSE_WAIT`-tilassa on yhteyden aloittaja on ilmoittanut katkaisevan yhteiden, mutta odottaa toisen pään ilmoittavan myös yhteyden katkaisemisesta. `LISTENING` kertoo, että koneesa on palvelinsovellus, joka käyttää porttia ja ottaa yhteyksiä ulkopuolelta.
 ![Soketti drawio](https://github.com/user-attachments/assets/7aeca76c-b9a4-435d-b981-dfefc056c0a7)
 
-Työaseman täytyy tietää palvelimen IP-osoite ja palvelinohjelman käyttämä kuljetusprotokolla (TCP tai UDP) ja porttinumero. Ensimmäisen viestin yhteydessä palvelin saa tietää, mihin porttiin ja IP-osoitteeseen työasemalle vastataan (return socket). Työaseman porttinumerot ovat **dynaamisia**, joka tarkoittaa sitä, että portiksi valitaan jokin yli 1024 oleva portti, joka ei ole muussa käytössä sillä hetkellä. Käytännössä numerot ovat Windows-koneissa yli 10 000. 
+Työaseman täytyy tietää palvelimen IP-osoite ja palvelinohjelman käyttämä kuljetusprotokolla (TCP tai UDP) ja porttinumero. Ensimmäisen viestin yhteydessä palvelin saa tietää, mihin porttiin ja IP-osoitteeseen työasemalle vastataan (return socket). Työaseman porttinumerot ovat **dynaamisia**, joka tarkoittaa sitä, että portiksi valitaan jokin yli 1024 oleva portti, joka ei ole muussa käytössä sillä hetkellä. Käytännössä numerot ovat Windows-koneissa yli 10 000. Soketit esitetään usien muodossa _IP-osoite_`:`_porttinumero_
 
 #Osoitteenkääntöpalvelu
 Edellisessä kuvassa työasemat käyttävät intranet-osoitteita, joista ei voi todellisuudessa käydä suoraan internet-liikennettä. Työaseman IP-osoite pitää vaihtaa julkiseksi IP-osoitteeksi ennen reititystä internettiin. IPv4-toteutuksissa tämä tehdään yleensä reitittimeen asennetun NAT-palvelimen (Network Address Translarion) avulla. Alkuperäinen NAT toimii siten, että organisaatiolla on esim. 100 kpl julkisia IP-osoitteita, jotka annetaan koneille silloin, kun ne liikennöivät internettiin. Nykyisin kuitenkin käytetään NAPT-palvelua (Network Address and Port Translation), jossa kaikki sisäverkon koneet käyttävät internet-liikenteessä reitittimen julkisia IP-osoittetta ja muutettua porttinumeroa. Tässä saatetaan käytää myös lyhennettä PAT (Port Address Translation). Arkikielessä termiä on yleensä pelkkää NAT. 
  
+![Soketti-Page-2 drawio](https://github.com/user-attachments/assets/48b4039d-8247-41f3-a9e8-a402844614df)
+
+Kuvassa NAPT-palvelu luo uudet soketit paluupaketteja varten. Niissä vastaanottaja on Reititin-NAPT-palvelimen julkinen IP-osoite ja jokainen yhteys saa uuden porttinumeron, esim 10 000 eteenpäin. Yhteyksien ylläpito perustuu yksinkertaiseen taulukoon:
+
+| Alkuperäinen | Muutettu | 
+|---|---|

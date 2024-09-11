@@ -60,3 +60,10 @@ Kuvassa NAPT-palvelu luo uudet soketit paluupaketteja varten. Niissä vastaanott
 192.168.253.150 : 12550 | 135.181.140.230 : 447 | 83.138.183.2 : 10002 | 135.181.140.230 : 447 
 
 Tuloksessa ei todellisuudessa muuteta vastaanottajan sokettia. Protokolla mahdollistaa kuitenkin myös sen muuttamisen, jolloin lähettäjän IP-osoitteet ja portit voidaan piilottaa käyttäjältä. Tätä omiaisuutta ei juurikaan nykyaikana enää käytetä. Tämä on esimerkki ns. dynaamisesta osoitteen käännössä, jolla mahdollistetaan asikkaiden (työasemien) käyttäminen yksityisistä (internet) osoitteista. Tarvittaessa voidaan tehdä ns. staattinen osoitteenkääntö, jossa palvelin on sisäverkossa ja käyttää internet-osoitetta.
+
+| Alkuperäinen Lähettäjä | Alkuperäinen Vastaanottaja Muutettu | Muutettu Lähettäjä | Muutettu Vastaanottaja |
+|---|---|---|---|
+0.0.0.0 : 0 | 03.130.183.2 : 00 | 0.0.0.0 : 0 | 192.168.253.10 : 8080 | 
+0.0.0.0 : 0 | 03.130.183.2 : 447 | 0.0.0.0 : 0 | 192.168.253.10 : 447
+
+Edellisenä esimerkissä sisäverkon koneessa `192.168.253.10` on asennettu web-palvelin, joka käyttää http-porttia TCP-porttia `8080` ja https-porttia vakioporttia `447`. Merkintä `0.0.0.0` tarkoittaa mitä tahansa IP-osoitetta. Samoin portti `0` tarkoittaa mitä tahansa porttia. Merkintä `255.255.255.255` taas tarkoittaa kaikkia IP-osoitteita. Lisäksi on hyvä muistaa, että A-luokan osoitesarja `127.0.0.0/8` on tarkoitettu tietokoneen sisäiseen käyttöön, vaikka sitä käytetään vain **loopback**-osoitetta `127.0.0.1`

@@ -59,7 +59,7 @@ Kuvassa NAPT-palvelu luo uudet soketit paluupaketteja varten. Niissä vastaanott
 192.168.253.100 : 32101 | 135.181.140.230 : 447 | 83.138.183.2 : 10001 | 135.181.140.230 : 447 
 192.168.253.150 : 12550 | 135.181.140.230 : 447 | 83.138.183.2 : 10002 | 135.181.140.230 : 447 
 
-Tuloksessa ei todellisuudessa muuteta vastaanottajan sokettia. Protokolla mahdollistaa kuitenkin myös sen muuttamisen, jolloin lähettäjän IP-osoitteet ja portit voidaan piilottaa käyttäjältä. Tätä omiaisuutta ei juurikaan nykyaikana enää käytetä. Tämä on esimerkki ns. dynaamisesta osoitteen käännössä, jolla mahdollistetaan asikkaiden (työasemien) käyttäminen yksityisistä (internet) osoitteista. Tarvittaessa voidaan tehdä ns. staattinen osoitteenkääntö, jossa palvelin on sisäverkossa ja käyttää internet-osoitetta.
+Tuloksessa ei todellisuudessa muuteta vastaanottajan sokettia. Protokolla mahdollistaa kuitenkin myös sen muuttamisen, jolloin lähettäjän IP-osoitteet ja portit voidaan piilottaa käyttäjältä. Tätä omiaisuutta ei juurikaan nykyaikana enää käytetä. Tämä on esimerkki ns. dynaamisesta osoitteen käännössä, jolla mahdollistetaan asikkaiden (työasemien) käyttäminen yksityisistä (internet) osoitteista. Tarvittaessa voidaan tehdä ns. staattinen osoitteenkääntö, jossa palvelin on sisäverkossa ja käyttää internet-osoitetta. Staattisesta osoitteenkäännöstä käytetään myös temiä portforwarding.
 
 | Alkuperäinen Lähettäjä | Alkuperäinen Vastaanottaja Muutettu | Muutettu Lähettäjä | Muutettu Vastaanottaja |
 |---|---|---|---|

@@ -70,3 +70,8 @@ set OPTION      - set an option
     retry=X             - set number of retries to X
     timeout=X           - set initial time-out interval to X seconds
 ```
+`nslookup www.raseko.fi 8.8.8.8` komenolla kysytään rasekon web-palvelimen tietoja Googlen DNS-palvelimelta `8.8.8.8`. 
+
+![DNS-forward drawio](https://github.com/user-attachments/assets/7d53d05c-1df3-46a2-8f5f-4a5d36e0cb71)
+
+Koneen asetuksista on määritelty käytettävissä olevat DNS-palvelimet. Yleensä ne ovat AD-intergroidut oman lähiverkon / DNS-palvelimet. Niiden tehtävänä on vastata oman organisaation koneita kosekiviin kyselyihin. Jos kysytään ulkopuolisten (internetissä olevien) koneiden osoitteita, kysely ohjataan oman operaatorin DNS-palvelimille. Niiden välimuistista tieot löytyy suurella todennäköysyydellä. Jos tietoa ei saada kysytään osoitetta juuritason palvelimilta. 
